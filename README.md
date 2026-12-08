@@ -33,3 +33,12 @@ npm run build    # dist/
 - 첫 화면 → 강점: `Home.jsx`의 `useScene`. 첫 화면 요소의 `data-out` 값(붙은 뒤 내린 거리, 화면 높이 단위)이 문턱이고, `data-dir`/`data-dir-sm`이 빠지는 쪽.
 - 들어오는 카드: `src/components/Slide.jsx`. `from`/`fromSm`/`fromLg`로 폭마다 방향을 준다. 지금은 강점 카드와 만든 것들의 그림에만 쓴다. 글, 2026 기록, 일하는 방식은 일부러 가만히 둔다.
 - 움직임 줄이기 설정이면 `main.jsx`가 `<html class="motion">`을 붙이지 않고, 모든 움직임 규칙이 그 클래스 아래에만 있다.
+
+
++ 이거지
+* 맞아?
+- 머리말
+- ㅊㅇ
+
+
+
